@@ -1,0 +1,6 @@
+{
+  "name": "Brain Test AI",
+  "description": "An AI-powered word memory and recall puzzle game that dynamically generates challenging word sets and decoy words based on creative themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
